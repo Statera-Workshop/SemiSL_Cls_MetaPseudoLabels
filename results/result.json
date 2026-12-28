@@ -1,0 +1,17 @@
+{
+ "name": "semib_mpl",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8906,
+ "chance": 0.8773,
+ "first10_loss": 1.46744,
+ "last10_loss": 0.09696,
+ "gpu_h": 0.066,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:31",
+ "notes": "Meta Pseudo Labels (Pham et al. 2021), first-order: the teacher (CE on labels + UDA consistency) makes hard pseudo-labels on strong views for the student; the teacher gets the feedback h x CE(teacher, pseudo-label) with h = student labelled loss before - after its update. Evaluated = student; 4000 steps; seed 777"
+}
